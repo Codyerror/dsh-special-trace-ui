@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Trajectory chat bubbles",
+    "description": "Restyles the Trajectory view as a chat stream: user and assistant records become aligned bubbles with role, time, lifecycle status, and elapsed badges that tick while running and freeze when done. Context, tool, and compaction records fold into collapsed Context (n) and Tools (n) groups under the nearest bubble; open them for the full Markdown, code, JSON, and tool output. Search, older-history paging, cross-view tool-call inspection, and automatic tail-follow are kept. Open a session and select the Trajectory tab (enable developer tools if the tab is hidden). The view replaces the shipped ledger while the bundle is enabled; turning the bundle off restores the native trajectory ledger.",
+    "detail": "docs/DETAIL.md"
+  }
+}

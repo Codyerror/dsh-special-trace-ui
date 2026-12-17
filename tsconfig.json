@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "strict": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "types": ["react", "react-dom"],
+    "paths": {
+      "@deepseek-ai/dsh-client-ui-conversation/client": ["./src/dsh/vendor-conversation.d.ts"],
+      "@deepseek-ai/dsh-attachment": ["./src/dsh/vendor-attachment.d.ts"],
+      "@deepseek-ai/dsh-client-store": ["./src/dsh/vendor-store.d.ts"],
+      "@deepseek-ai/dsh-session/types": ["./src/dsh/vendor-session.d.ts"],
+      "@deepseek-ai/dsh-util-values": ["./src/dsh/vendor-values.d.ts"],
+      "@deepseek-ai/dsh-client-ui-slots": ["./src/dsh/vendor-slots.d.ts"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "src/**/*.d.ts"]
+}
